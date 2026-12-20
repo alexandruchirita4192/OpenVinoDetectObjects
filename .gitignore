@@ -221,3 +221,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local camera data and model weights
+/data/
+/models/
+/output/
+/.work/
+/configs/local*.yaml
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.m4v
+*.sqlite
+*.sqlite3
+*.sqlite*
+*.db
+*.db-*

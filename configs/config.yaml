@@ -1,0 +1,29 @@
+device: MYRIAD
+model: models/public/ssd_mobilenet_v1_coco/FP16/ssd_mobilenet_v1_coco.xml
+labels: models/coco_91cl_bkgr.txt
+# Optional SSD-compatible IR feature model; input/output settings must match it.
+embedding_model: null
+embedding_device: CPU
+embedding_rgb: true
+embedding_scale: 255.0
+embedding_mean: [0.485, 0.456, 0.406]
+embedding_std: [0.229, 0.224, 0.225]
+workspace: .work
+sample_seconds: 1.0
+confidence: 0.50
+classes: [] # empty = all detector classes except ignored_classes
+ignored_classes: [person, cat, dog, bird]
+baseline_min_hits: 3
+baseline_min_fraction: 0.60
+similarity: 0.82
+ambiguity_margin: 0.04
+movement_fraction: 0.025 # fraction of image diagonal
+confirmation_samples: 3
+missing_samples: 5
+region_change: 0.16
+align: true
+alignment_max_shift: 0.08
+min_alignment_inliers: 15
+template_threshold: 0.87
+template_margin: 0.04
+save_evidence: true
